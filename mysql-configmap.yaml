@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mysql-config
+data:
+  MYSQL_DATABASE: spring_boot_db
+  MYSQL_USER: springapp
+  MYSQL_PASSWORD: lab-only-app-pass
+  MYSQL_ROOT_PASSWORD: lab-only-root-pass
